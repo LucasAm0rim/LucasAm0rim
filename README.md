@@ -16,7 +16,7 @@ O PIB trimestral desde 1996, com dados do IBGE: contribuição de cada setor, re
 
 ### [Macroeconomia: Brasil e Goiás](https://github.com/LucasAm0rim/Macroeconomia-Brasil)
 
-Inflação, juros, atividade e emprego de 2021 a 2025. Entre os resultados, a inflação média de Goiânia não difere da nacional, mas oscila 1,5 vez mais.
+Inflação, juros, atividade e emprego de 2021 a 2025. Entre os resultados, a inflação média de Goiânia não difere da nacional, mas oscila cerca de 50% mais.
 `Python` `pandas` `séries temporais`
 
 *Os projetos são estudos acadêmicos e não constituem recomendação de investimento.*
