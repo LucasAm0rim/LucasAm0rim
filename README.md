@@ -1,28 +1,37 @@
-# 👋 Hello, I'm Lucas Amorim.  
-I am an Economics student focused on quantitative analysis applied to financial markets.  
-My background combines **statistics, programming, and economic theory** to transform data into actionable insights.
+# Lucas Amorim
 
----
+Estudante de Ciências Econômicas na Universidade Federal de Goiás (UFG). Uso estatística, programação e teoria econômica para analisar a economia brasileira e avaliar empresas.
 
-## 🧠 Current Focus
+## Projetos
 
-**Data Analysis applied to Finance:** Working with financial datasets, extracting insights, and supporting data-driven decision-making  
+### [Ambev (ABEV3): valuation por fluxo de caixa descontado](https://github.com/LucasAm0rim/DCF-da-Ambev)
 
-**Statistics & Econometrics:** Statistical inference, hypothesis testing, and regression analysis applied to economic problems  
+Quanto vale uma ação da Ambev, e o que o preço atual supõe? O modelo estima R$ 14,92 por ação, contra cotação de R$ 15,90 em 02/12/2026, e mostra como esse número muda com as premissas e com o método.
+`Python` `Streamlit` `valuation`
 
-**Machine Learning:** Supervised learning, model evaluation, and basic predictive modeling techniques  
+### [Atlas PIB Brasil](https://github.com/LucasAm0rim/atlas-pib-brasil)
 
-**Macroeconomic Analysis:** Interpretation of economic indicators such as inflation, interest rates, and GDP trends  
+O PIB trimestral desde 1996, com dados do IBGE: contribuição de cada setor, recessões técnicas, carregamento estatístico e uma manchete escrita a partir dos números de cada trimestre.
+`TypeScript` `React` `Contas Nacionais`
 
-**Data-driven Problem Solving:** Applying analytical thinking and quantitative methods to solve real-world problems  
+### [Macroeconomia: Brasil e Goiás](https://github.com/LucasAm0rim/Macroeconomia-Brasil)
 
+Inflação, juros, atividade e emprego de 2021 a 2025. Entre os resultados, a inflação média de Goiânia não difere da nacional, mas oscila 1,5 vez mais.
+`Python` `pandas` `séries temporais`
 
-## 🛠️ Tech Stack
+*Os projetos são estudos acadêmicos e não constituem recomendação de investimento.*
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</div>
+## Áreas de estudo
+
+- **Finanças:** avaliação de empresas e análise de demonstrativos.
+- **Macroeconomia:** inflação, juros, atividade e mercado de trabalho.
+- **Estatística e econometria:** inferência, testes de hipótese e regressão.
+- **Aprendizado de máquina:** modelos supervisionados e avaliação de modelos.
+
+## Ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
